@@ -1,0 +1,1056 @@
+Round,Team_A,Team_B,Occurrences,Team_A_Wins,Team_B_Wins
+R64,Duke,Siena,1000,734,266
+R64,Ohio State,TCU,1000,708,292
+R64,Northern Iowa,St. John's,1000,272,728
+R64,Cal Baptist,Kansas,1000,819,181
+R64,Louisville,South Florida,1000,706,294
+R64,Michigan State,North Dakota State,1000,757,243
+R64,UCF,UCLA,1000,252,748
+R64,Connecticut,Furman,1000,47,953
+R64,Florida,Prairie View A&M,1000,732,268
+R64,Clemson,Iowa,1000,741,259
+R64,McNeese State,Vanderbilt,1000,722,278
+R64,Nebraska,Troy,1000,762,238
+R64,North Carolina,VCU,1000,718,282
+R64,Illinois,Penn,1000,112,888
+R64,Saint Mary's,Texas A&M,1000,736,264
+R64,Houston,Idaho,1000,747,253
+R64,Arizona,LIU Brooklyn,1000,46,954
+R64,Utah State,Villanova,1000,263,737
+R64,High Point,Wisconsin,1000,258,742
+R64,Arkansas,Hawaii,1000,736,264
+R64,BYU,Texas,1000,739,261
+R64,Gonzaga,Kennesaw State,1000,738,262
+R64,Miami FL,Missouri,1000,406,594
+R64,Purdue,Queens,1000,59,941
+R64,Howard,Michigan,1000,256,744
+R64,Georgia,Saint Louis,1000,769,231
+R64,Akron,Texas Tech,1000,265,735
+R64,Alabama,Hofstra,1000,750,250
+R64,Miami OH,Tennessee,1000,687,313
+R64,Virginia,Wright State,1000,750,250
+R64,Kentucky,Santa Clara,1000,745,255
+R64,Iowa State,Tennessee State,1000,748,252
+R32,Furman,UCLA,714,153,561
+R32,LIU Brooklyn,Villanova,704,522,182
+R32,North Carolina,Penn,634,167,467
+R32,Cal Baptist,St. John's,604,489,115
+R32,Georgia,Michigan,579,143,436
+R32,Iowa State,Kentucky,559,170,389
+R32,Missouri,Queens,558,163,395
+R32,McNeese State,Nebraska,555,437,118
+R32,Alabama,Texas Tech,553,155,398
+R32,BYU,Gonzaga,550,394,156
+R32,Louisville,Michigan State,545,405,140
+R32,Arkansas,Wisconsin,543,160,383
+R32,Clemson,Florida,542,143,399
+R32,Houston,Saint Mary's,536,153,383
+R32,Miami OH,Virginia,511,396,115
+R32,Duke,Ohio State,506,379,127
+R32,Miami FL,Queens,383,71,312
+R32,Penn,VCU,254,154,100
+R32,LIU Brooklyn,Utah State,250,190,60
+R32,Furman,UCF,239,65,174
+R32,Tennessee,Virginia,239,172,67
+R32,Duke,TCU,228,166,62
+R32,Cal Baptist,Northern Iowa,215,128,87
+R32,Michigan State,South Florida,212,53,159
+R32,Houston,Texas A&M,211,59,152
+R32,Nebraska,Vanderbilt,207,55,152
+R32,Ohio State,Siena,202,48,154
+R32,Idaho,Saint Mary's,200,45,155
+R32,Clemson,Prairie View A&M,199,56,143
+R32,Hawaii,Wisconsin,199,43,156
+R32,Akron,Alabama,197,152,45
+R32,Arkansas,High Point,193,51,142
+R32,Florida,Iowa,190,145,45
+R32,Georgia,Howard,190,60,130
+R32,Iowa State,Santa Clara,189,56,133
+R32,BYU,Kennesaw State,189,137,52
+R32,Gonzaga,Texas,188,50,138
+R32,Kentucky,Tennessee State,186,123,63
+R32,Hofstra,Texas Tech,182,49,133
+R32,Miami OH,Wright State,176,76,100
+R32,McNeese State,Troy,167,84,83
+R32,Michigan,Saint Louis,165,123,42
+R32,Louisville,North Dakota State,161,118,43
+R32,Kansas,St. John's,124,38,86
+R32,Illinois,North Carolina,84,16,68
+R32,North Dakota State,South Florida,82,13,69
+R32,Tennessee,Wright State,74,49,25
+R32,Kennesaw State,Texas,73,20,53
+R32,Troy,Vanderbilt,71,18,53
+R32,Iowa,Prairie View A&M,69,18,51
+R32,Akron,Hofstra,68,49,19
+R32,Santa Clara,Tennessee State,66,50,16
+R32,Howard,Saint Louis,66,49,17
+R32,Hawaii,High Point,65,15,50
+R32,Siena,TCU,64,44,20
+R32,Kansas,Northern Iowa,57,13,44
+R32,Idaho,Texas A&M,53,16,37
+R32,Missouri,Purdue,36,26,10
+R32,Connecticut,UCLA,34,14,20
+R32,Arizona,Villanova,33,22,11
+R32,Illinois,VCU,28,8,20
+R32,Miami FL,Purdue,23,16,7
+R32,Arizona,Utah State,13,9,4
+R32,Connecticut,UCF,13,5,8
+S16,LIU Brooklyn,Wisconsin,395,353,42
+S16,BYU,Queens,373,61,312
+S16,Penn,Saint Mary's,335,264,71
+S16,Cal Baptist,Duke,333,307,26
+S16,Louisville,UCLA,311,227,84
+S16,Michigan,Texas Tech,294,220,74
+S16,Florida,McNeese State,283,32,251
+S16,Kentucky,Miami OH,239,70,169
+S16,Arkansas,LIU Brooklyn,146,13,133
+S16,Gonzaga,Queens,143,11,132
+S16,Queens,Texas,141,81,60
+S16,South Florida,UCLA,137,97,40
+S16,Houston,Penn,133,9,124
+S16,High Point,LIU Brooklyn,131,53,78
+S16,North Carolina,Saint Mary's,131,95,36
+S16,Cal Baptist,Siena,120,56,64
+S16,Georgia,Texas Tech,118,91,27
+S16,Alabama,Michigan,115,25,90
+S16,Penn,Texas A&M,115,70,45
+S16,Kentucky,Tennessee,114,32,82
+S16,Duke,St. John's,113,78,35
+S16,Furman,Louisville,112,30,82
+S16,Florida,Vanderbilt,110,79,31
+S16,Clemson,McNeese State,110,47,63
+S16,Cal Baptist,Ohio State,109,74,35
+S16,Akron,Michigan,108,29,79
+S16,Miami OH,Santa Clara,106,56,50
+S16,Michigan State,UCLA,103,77,26
+S16,BYU,Missouri,103,80,23
+S16,McNeese State,Prairie View A&M,102,25,77
+S16,Villanova,Wisconsin,99,74,25
+S16,Kentucky,Virginia,93,18,75
+S16,Iowa State,Miami OH,93,14,79
+S16,Florida,Nebraska,92,71,21
+S16,Louisville,UCF,91,62,29
+S16,Howard,Texas Tech,89,65,24
+S16,Duke,Northern Iowa,71,61,10
+S16,Kentucky,Wright State,66,25,41
+S16,Saint Mary's,VCU,64,21,43
+S16,Florida,Troy,59,38,21
+S16,Cal Baptist,TCU,55,38,17
+S16,Iowa State,Tennessee,53,15,38
+S16,Houston,North Carolina,52,19,33
+S16,Kennesaw State,Queens,50,19,31
+S16,Furman,South Florida,47,7,40
+S16,Furman,Michigan State,47,14,33
+S16,BYU,Miami FL,47,27,20
+S16,Iowa State,Virginia,46,10,36
+S16,Akron,Georgia,44,15,29
+S16,Hofstra,Michigan,42,8,34
+S16,Arkansas,Villanova,42,9,33
+S16,Alabama,Howard,41,14,27
+S16,Michigan State,UCF,40,30,10
+S16,Hawaii,LIU Brooklyn,40,18,22
+S16,North Carolina,Texas A&M,40,32,8
+S16,South Florida,UCF,39,33,6
+S16,Prairie View A&M,Vanderbilt,39,29,10
+S16,High Point,Villanova,38,15,23
+S16,Idaho,Penn,38,20,18
+S16,Gonzaga,Missouri,37,29,8
+S16,Clemson,Vanderbilt,37,32,5
+S16,Akron,Howard,37,10,27
+S16,Nebraska,Prairie View A&M,36,11,25
+S16,Siena,St. John's,35,24,11
+S16,Iowa State,Wright State,34,13,21
+S16,Miami OH,Tennessee State,34,17,17
+S16,Ohio State,St. John's,34,26,8
+S16,Missouri,Texas,33,12,21
+S16,Santa Clara,Tennessee,32,6,26
+S16,Clemson,Nebraska,32,26,6
+S16,Northern Iowa,Siena,31,2,29
+S16,Santa Clara,Virginia,31,8,23
+S16,Saint Louis,Texas Tech,30,23,7
+S16,Alabama,Georgia,30,8,22
+S16,Utah State,Wisconsin,30,18,12
+S16,North Dakota State,UCLA,30,22,8
+S16,Duke,Kansas,28,22,6
+S16,Texas A&M,VCU,27,8,19
+S16,Iowa,McNeese State,26,12,14
+S16,Northern Iowa,Ohio State,25,5,20
+S16,Tennessee,Tennessee State,22,12,10
+S16,Gonzaga,Miami FL,21,6,15
+S16,Houston,VCU,21,4,17
+S16,Clemson,Troy,20,12,8
+S16,Iowa,Vanderbilt,19,13,6
+S16,St. John's,TCU,19,3,16
+S16,Arkansas,Utah State,18,3,15
+S16,Prairie View A&M,Troy,17,13,4
+S16,Kennesaw State,Missouri,16,10,6
+S16,Miami FL,Texas,15,4,11
+S16,High Point,Utah State,15,3,12
+S16,Arizona,Wisconsin,15,10,5
+S16,Santa Clara,Wright State,14,3,11
+S16,Hawaii,Villanova,14,6,8
+S16,Alabama,Saint Louis,14,4,10
+S16,Iowa,Nebraska,13,11,2
+S16,North Dakota State,UCF,12,9,3
+S16,Tennessee State,Virginia,12,2,10
+S16,Kansas,Siena,12,4,8
+S16,Furman,North Dakota State,12,0,12
+S16,Idaho,North Carolina,12,3,9
+S16,Hofstra,Howard,12,7,5
+S16,Akron,Saint Louis,12,2,10
+S16,Georgia,Hofstra,11,8,3
+S16,Tennessee State,Wright State,11,4,7
+S16,Connecticut,Louisville,9,4,5
+S16,Arizona,High Point,8,5,3
+S16,Illinois,Saint Mary's,8,6,2
+S16,Idaho,VCU,8,2,6
+S16,BYU,Purdue,8,6,2
+S16,Kansas,Ohio State,7,2,5
+S16,Illinois,Texas A&M,7,6,1
+S16,Houston,Illinois,6,1,5
+S16,Arizona,Arkansas,5,5,0
+S16,Gonzaga,Purdue,5,3,2
+S16,Iowa,Troy,5,2,3
+S16,Connecticut,South Florida,5,1,4
+S16,Northern Iowa,TCU,4,1,3
+S16,Kansas,TCU,4,0,4
+S16,Kennesaw State,Miami FL,4,3,1
+S16,Idaho,Illinois,3,1,2
+S16,Connecticut,Michigan State,3,1,2
+S16,Arizona,Hawaii,3,3,0
+S16,Hofstra,Saint Louis,3,0,3
+S16,Purdue,Texas,2,0,2
+S16,Kennesaw State,Purdue,2,2,0
+S16,Connecticut,North Dakota State,2,1,1
+S16,Hawaii,Utah State,1,0,1
+E8,LIU Brooklyn,Queens,332,178,154
+E8,Cal Baptist,Louisville,168,130,38
+E8,McNeese State,Penn,157,62,95
+E8,Miami OH,Michigan,134,116,18
+E8,Florida,Penn,119,4,115
+E8,BYU,LIU Brooklyn,96,15,81
+E8,Cal Baptist,UCLA,84,63,21
+E8,Duke,Louisville,79,59,20
+E8,Cal Baptist,Michigan State,79,70,9
+E8,Cal Baptist,South Florida,79,51,28
+E8,Queens,Villanova,73,63,10
+E8,Michigan,Tennessee,73,57,16
+E8,Penn,Prairie View A&M,67,29,38
+E8,McNeese State,North Carolina,64,44,20
+E8,Kentucky,Michigan,60,17,43
+E8,LIU Brooklyn,Texas,57,41,16
+E8,Michigan,Virginia,55,39,16
+E8,Queens,Wisconsin,52,37,15
+E8,McNeese State,Saint Mary's,51,31,20
+E8,Clemson,Penn,50,11,39
+E8,Georgia,Miami OH,48,17,31
+E8,Louisville,Ohio State,40,7,33
+E8,Howard,Miami OH,40,23,17
+E8,Louisville,Siena,39,12,27
+E8,Miami OH,Texas Tech,39,28,11
+E8,High Point,Queens,37,13,24
+E8,Florida,North Carolina,35,23,12
+E8,Duke,South Florida,34,29,5
+E8,Gonzaga,LIU Brooklyn,33,2,31
+E8,Michigan,Wright State,31,20,11
+E8,BYU,Villanova,30,7,23
+E8,Iowa State,Michigan,29,12,17
+E8,Queens,Utah State,29,19,10
+E8,LIU Brooklyn,Missouri,28,23,5
+E8,Michigan,Santa Clara,27,18,9
+E8,McNeese State,VCU,26,14,12
+E8,McNeese State,Texas A&M,26,9,17
+E8,Tennessee,Texas Tech,26,6,20
+E8,Penn,Vanderbilt,26,19,7
+E8,Siena,South Florida,25,15,10
+E8,Cal Baptist,Furman,24,9,15
+E8,Penn,Troy,23,12,11
+E8,Georgia,Virginia,23,22,1
+E8,Cal Baptist,UCF,22,13,9
+E8,Clemson,Saint Mary's,22,17,5
+E8,North Carolina,Prairie View A&M,22,2,20
+E8,LIU Brooklyn,Miami FL,22,21,1
+E8,Siena,UCLA,22,19,3
+E8,Georgia,Kentucky,22,17,5
+E8,Texas Tech,Virginia,22,12,10
+E8,Howard,Kentucky,22,17,5
+E8,Clemson,North Carolina,22,15,7
+E8,Duke,UCLA,21,18,3
+E8,Florida,Saint Mary's,20,13,7
+E8,Akron,Miami OH,20,9,11
+E8,Howard,Virginia,20,16,4
+E8,Louisville,St. John's,20,6,14
+E8,Alabama,Miami OH,20,3,17
+E8,Duke,Michigan State,19,13,6
+E8,Georgia,Tennessee,18,16,2
+E8,Michigan State,Siena,18,5,13
+E8,Nebraska,Penn,18,3,15
+E8,Kentucky,Texas Tech,18,5,13
+E8,Howard,Tennessee,18,9,9
+E8,Prairie View A&M,Saint Mary's,18,15,3
+E8,Miami OH,Saint Louis,18,8,10
+E8,Georgia,Wright State,17,11,6
+E8,Kennesaw State,LIU Brooklyn,17,5,12
+E8,Cal Baptist,North Dakota State,16,8,8
+E8,Iowa,Penn,16,3,13
+E8,BYU,High Point,16,4,12
+E8,Louisville,TCU,15,5,10
+E8,Florida,VCU,15,11,4
+E8,Michigan,Tennessee State,14,12,2
+E8,Prairie View A&M,VCU,14,8,6
+E8,South Florida,St. John's,13,5,8
+E8,Houston,McNeese State,13,4,9
+E8,Arkansas,Queens,13,2,11
+E8,Michigan State,Ohio State,13,4,9
+E8,Duke,North Dakota State,13,10,3
+E8,Florida,Texas A&M,13,10,3
+E8,Howard,Wright State,12,9,3
+E8,Ohio State,UCLA,11,6,5
+E8,Texas,Villanova,11,3,8
+E8,Duke,UCF,11,10,1
+E8,Ohio State,South Florida,11,9,2
+E8,Texas Tech,Wright State,11,9,2
+E8,Hawaii,Queens,11,4,7
+E8,Georgia,Santa Clara,11,9,2
+E8,Santa Clara,Texas Tech,9,4,5
+E8,Akron,Kentucky,9,7,2
+E8,Clemson,VCU,9,5,4
+E8,Arizona,Queens,9,0,9
+E8,Louisville,Northern Iowa,9,1,8
+E8,Texas,Wisconsin,9,1,8
+E8,BYU,Utah State,9,2,7
+E8,VCU,Vanderbilt,9,3,6
+E8,Duke,Furman,9,6,3
+E8,Iowa,North Carolina,9,9,0
+E8,Akron,Virginia,8,7,1
+E8,Idaho,McNeese State,8,8,0
+E8,TCU,UCLA,8,5,3
+E8,Furman,Siena,8,3,5
+E8,Akron,Tennessee,8,6,2
+E8,Saint Louis,Virginia,8,6,2
+E8,Missouri,Villanova,8,3,5
+E8,Clemson,Texas A&M,8,5,3
+E8,Prairie View A&M,Texas A&M,8,5,3
+E8,Illinois,McNeese State,8,1,7
+E8,St. John's,UCLA,8,6,2
+E8,High Point,Texas,7,6,1
+E8,North Carolina,Vanderbilt,7,1,6
+E8,Michigan State,St. John's,7,0,7
+E8,South Florida,TCU,7,2,5
+E8,Siena,UCF,7,4,3
+E8,Nebraska,Saint Mary's,7,4,3
+E8,Alabama,Kentucky,7,6,1
+E8,Alabama,Tennessee,7,4,3
+E8,Florida,Idaho,7,3,4
+E8,Miami FL,Villanova,7,4,3
+E8,Houston,Prairie View A&M,7,0,7
+E8,Arizona,BYU,6,5,1
+E8,Furman,Ohio State,6,1,5
+E8,BYU,Hawaii,6,1,5
+E8,Florida,Houston,6,5,1
+E8,BYU,Wisconsin,6,3,3
+E8,Kansas,Louisville,6,3,3
+E8,Georgia,Iowa State,6,2,4
+E8,North Dakota State,Siena,6,0,6
+E8,Gonzaga,Villanova,6,2,4
+E8,Nebraska,North Carolina,6,6,0
+E8,Iowa State,Texas Tech,5,1,4
+E8,Kentucky,Saint Louis,5,2,3
+E8,Saint Louis,Tennessee,5,4,1
+E8,Akron,Santa Clara,5,3,2
+E8,Idaho,Prairie View A&M,5,1,4
+E8,Saint Mary's,Vanderbilt,5,2,3
+E8,Georgia,Tennessee State,5,2,3
+E8,Kennesaw State,Wisconsin,5,2,3
+E8,Arkansas,BYU,5,3,2
+E8,Florida,Illinois,5,2,3
+E8,Nebraska,VCU,5,4,1
+E8,St. John's,UCF,5,3,2
+E8,Alabama,Virginia,4,4,0
+E8,Texas,Utah State,4,1,3
+E8,North Dakota State,Ohio State,4,2,2
+E8,Howard,Tennessee State,4,2,2
+E8,Saint Louis,Wright State,4,2,2
+E8,Iowa,VCU,4,3,1
+E8,Howard,Santa Clara,4,3,1
+E8,Howard,Iowa State,4,3,1
+E8,Iowa,Saint Mary's,4,4,0
+E8,Alabama,Santa Clara,4,2,2
+E8,Alabama,Tennessee State,4,4,0
+E8,North Carolina,Troy,4,1,3
+E8,Miami FL,Wisconsin,4,3,1
+E8,Saint Louis,Santa Clara,4,3,1
+E8,Michigan State,TCU,4,0,4
+E8,High Point,Missouri,4,3,1
+E8,High Point,Miami FL,4,1,3
+E8,Gonzaga,Wisconsin,4,2,2
+E8,Hofstra,Virginia,4,4,0
+E8,Hawaii,Kennesaw State,3,2,1
+E8,Hawaii,Texas,3,1,2
+E8,Illinois,Prairie View A&M,3,1,2
+E8,Hofstra,Santa Clara,3,3,0
+E8,High Point,Kennesaw State,3,2,1
+E8,Clemson,Idaho,3,3,0
+E8,Troy,VCU,3,2,1
+E8,Northern Iowa,South Florida,3,3,0
+E8,Hofstra,Tennessee,3,2,1
+E8,Cal Baptist,Connecticut,3,3,0
+E8,Saint Mary's,Troy,3,1,2
+E8,Alabama,Iowa State,3,1,2
+E8,Missouri,Wisconsin,3,1,2
+E8,Arkansas,Missouri,3,1,2
+E8,Gonzaga,High Point,2,1,1
+E8,Illinois,Nebraska,2,0,2
+E8,North Dakota State,St. John's,2,0,2
+E8,Kansas,South Florida,2,1,1
+E8,Hofstra,Iowa State,2,2,0
+E8,TCU,UCF,2,2,0
+E8,Northern Iowa,UCLA,2,2,0
+E8,Connecticut,Northern Iowa,2,1,1
+E8,Hofstra,Kentucky,2,1,1
+E8,North Dakota State,TCU,2,1,1
+E8,Alabama,Wright State,2,1,1
+E8,Akron,Wright State,2,2,0
+E8,Houston,Vanderbilt,2,0,2
+E8,Tennessee State,Texas Tech,2,0,2
+E8,Arizona,Missouri,2,2,0
+E8,Akron,Tennessee State,2,1,1
+E8,Nebraska,Texas A&M,2,0,2
+E8,Clemson,Houston,2,2,0
+E8,Arizona,Texas,2,2,0
+E8,Texas A&M,Vanderbilt,2,1,1
+E8,Furman,St. John's,2,0,2
+E8,Hofstra,Miami OH,2,2,0
+E8,Houston,Iowa,2,1,1
+E8,Akron,Iowa State,2,1,1
+E8,Kansas,UCLA,2,2,0
+E8,Kennesaw State,Villanova,2,0,2
+E8,Arizona,Kennesaw State,2,0,2
+E8,Iowa,Texas A&M,2,2,0
+E8,Arkansas,Kennesaw State,1,1,0
+E8,Clemson,Illinois,1,1,0
+E8,Texas A&M,Troy,1,0,1
+E8,Michigan State,Northern Iowa,1,0,1
+E8,Iowa State,Saint Louis,1,1,0
+E8,Missouri,Utah State,1,1,0
+E8,Gonzaga,Hawaii,1,0,1
+E8,High Point,Purdue,1,1,0
+E8,Kennesaw State,Utah State,1,0,1
+E8,Ohio State,UCF,1,1,0
+E8,Hofstra,Tennessee State,1,1,0
+E8,Purdue,Wisconsin,1,0,1
+E8,Idaho,Iowa,1,0,1
+E8,Arizona,Gonzaga,1,1,0
+E8,Connecticut,Duke,1,1,0
+E8,LIU Brooklyn,Purdue,1,1,0
+E8,Kansas,North Dakota State,1,0,1
+E8,Idaho,Troy,1,0,1
+E8,Arizona,Miami FL,1,0,1
+E8,Connecticut,TCU,1,0,1
+E8,Miami FL,Utah State,1,0,1
+E8,Arkansas,Gonzaga,1,0,1
+E8,Gonzaga,Utah State,1,0,1
+E8,Kansas,Michigan State,1,1,0
+E8,Arkansas,Miami FL,1,1,0
+E8,Hofstra,Wright State,1,0,1
+E8,Furman,Northern Iowa,1,0,1
+E8,Houston,Troy,1,0,1
+E8,Furman,TCU,1,0,1
+E8,Purdue,Villanova,1,1,0
+E8,Saint Louis,Tennessee State,1,1,0
+E8,Idaho,Vanderbilt,1,0,1
+E8,Arkansas,Texas,1,0,1
+F4,Cal Baptist,Penn,137,59,78
+F4,LIU Brooklyn,Michigan,91,84,7
+F4,LIU Brooklyn,Miami OH,83,57,26
+F4,Miami OH,Queens,72,24,48
+F4,Michigan,Queens,64,2,62
+F4,Cal Baptist,McNeese State,61,36,25
+F4,Duke,Penn,48,2,46
+F4,Georgia,LIU Brooklyn,38,6,32
+F4,Howard,LIU Brooklyn,35,16,19
+F4,Georgia,Queens,33,9,24
+F4,Howard,Queens,32,14,18
+F4,Penn,Siena,29,15,14
+F4,Louisville,Penn,29,12,17
+F4,Cal Baptist,Prairie View A&M,29,11,18
+F4,Queens,Texas Tech,27,23,4
+F4,LIU Brooklyn,Texas Tech,26,25,1
+F4,Duke,McNeese State,22,2,20
+F4,Cal Baptist,Florida,21,17,4
+F4,Kentucky,LIU Brooklyn,20,1,19
+F4,Michigan,Villanova,19,7,12
+F4,Duke,Prairie View A&M,18,14,4
+F4,McNeese State,Siena,17,4,13
+F4,Ohio State,Penn,17,8,9
+F4,Cal Baptist,VCU,17,11,6
+F4,Akron,Queens,16,5,11
+F4,Louisville,McNeese State,16,2,14
+F4,Penn,St. John's,16,13,3
+F4,Cal Baptist,Clemson,15,12,3
+F4,Queens,Saint Louis,15,11,4
+F4,Queens,Tennessee,15,11,4
+F4,Penn,UCLA,14,11,3
+F4,Penn,South Florida,13,9,4
+F4,Cal Baptist,North Carolina,13,11,2
+F4,Iowa State,LIU Brooklyn,12,1,11
+F4,McNeese State,Ohio State,12,6,6
+F4,Akron,LIU Brooklyn,12,4,8
+F4,Cal Baptist,Saint Mary's,12,9,3
+F4,BYU,Miami OH,12,8,4
+F4,Miami OH,Villanova,12,9,3
+F4,McNeese State,South Florida,12,7,5
+F4,LIU Brooklyn,Santa Clara,11,7,4
+F4,LIU Brooklyn,Virginia,11,10,1
+F4,Duke,Florida,11,7,4
+F4,LIU Brooklyn,Wright State,11,5,6
+F4,LIU Brooklyn,Tennessee,10,7,3
+F4,Alabama,LIU Brooklyn,10,0,10
+F4,Kentucky,Queens,10,1,9
+F4,Miami OH,Wisconsin,10,7,3
+F4,High Point,Michigan,10,9,1
+F4,Queens,Wright State,10,5,5
+F4,Michigan State,Penn,9,0,9
+F4,Cal Baptist,Texas A&M,9,5,4
+F4,Florida,Ohio State,9,0,9
+F4,Duke,North Carolina,9,6,3
+F4,High Point,Miami OH,9,4,5
+F4,Miami OH,Texas,9,1,8
+F4,Cal Baptist,Iowa,9,6,3
+F4,Cal Baptist,Troy,9,5,4
+F4,McNeese State,UCLA,8,6,2
+F4,Ohio State,Prairie View A&M,8,5,3
+F4,Clemson,Siena,8,2,6
+F4,Louisville,Prairie View A&M,8,5,3
+F4,Florida,Siena,7,1,6
+F4,Prairie View A&M,Siena,7,4,3
+F4,LIU Brooklyn,Saint Louis,7,3,4
+F4,Furman,Penn,7,2,5
+F4,Penn,TCU,7,5,2
+F4,McNeese State,St. John's,7,6,1
+F4,Louisville,Vanderbilt,7,4,3
+F4,Michigan,Wisconsin,7,2,5
+F4,Miami OH,Utah State,7,6,1
+F4,McNeese State,North Dakota State,7,2,5
+F4,BYU,Michigan,7,7,0
+F4,Clemson,Duke,7,1,6
+F4,Iowa State,Queens,7,2,5
+F4,BYU,Georgia,6,4,2
+F4,Queens,Virginia,6,5,1
+F4,Clemson,Louisville,6,1,5
+F4,Hofstra,LIU Brooklyn,6,1,5
+F4,Duke,Texas A&M,6,6,0
+F4,Alabama,Queens,6,0,6
+F4,Duke,Saint Mary's,5,3,2
+F4,McNeese State,TCU,5,4,1
+F4,Howard,Villanova,5,0,5
+F4,High Point,Tennessee,5,4,1
+F4,Clemson,Ohio State,5,1,4
+F4,Louisville,Saint Mary's,5,5,0
+F4,Hofstra,Queens,5,0,5
+F4,Queens,Santa Clara,5,4,1
+F4,Michigan State,Prairie View A&M,5,5,0
+F4,Prairie View A&M,St. John's,5,2,3
+F4,Siena,Troy,5,3,2
+F4,Duke,Vanderbilt,5,5,0
+F4,Cal Baptist,Vanderbilt,5,2,3
+F4,Florida,South Florida,5,3,2
+F4,Louisville,North Carolina,5,3,2
+F4,Michigan,Missouri,5,1,4
+F4,Florida,St. John's,5,1,4
+F4,LIU Brooklyn,Tennessee State,5,3,2
+F4,McNeese State,Northern Iowa,4,1,3
+F4,Prairie View A&M,South Florida,4,0,4
+F4,Texas,Texas Tech,4,3,1
+F4,Ohio State,Saint Mary's,4,3,1
+F4,Georgia,Utah State,4,3,1
+F4,High Point,Texas Tech,4,3,1
+F4,Furman,Prairie View A&M,4,2,2
+F4,Duke,Nebraska,4,2,2
+F4,Arkansas,Michigan,4,3,1
+F4,Cal Baptist,Idaho,4,1,3
+F4,Michigan,Utah State,4,0,4
+F4,Penn,UCF,4,3,1
+F4,Prairie View A&M,UCLA,4,2,2
+F4,Saint Mary's,South Florida,4,0,4
+F4,Louisville,VCU,4,3,1
+F4,Idaho,Louisville,3,1,2
+F4,Hawaii,Texas Tech,3,2,1
+F4,Louisville,Nebraska,3,2,1
+F4,Clemson,North Dakota State,3,1,2
+F4,McNeese State,Michigan State,3,3,0
+F4,Nebraska,Siena,3,1,2
+F4,Duke,VCU,3,2,1
+F4,Texas Tech,Wisconsin,3,1,2
+F4,Arizona,Michigan,3,2,1
+F4,Kansas,North Carolina,3,2,1
+F4,Ohio State,VCU,3,2,1
+F4,Alabama,Hawaii,3,2,1
+F4,Iowa,TCU,3,1,2
+F4,Clemson,Northern Iowa,3,1,2
+F4,BYU,Howard,3,2,1
+F4,Northern Iowa,Penn,3,1,2
+F4,Nebraska,South Florida,3,0,3
+F4,Texas Tech,Villanova,3,2,1
+F4,Miami OH,Missouri,3,1,2
+F4,Gonzaga,Miami OH,3,1,2
+F4,Hawaii,Michigan,3,3,0
+F4,Georgia,Villanova,3,1,2
+F4,Georgia,Wisconsin,3,0,3
+F4,Florida,TCU,3,0,3
+F4,Cal Baptist,Nebraska,3,3,0
+F4,Tennessee,Wisconsin,3,0,3
+F4,Georgia,High Point,3,1,2
+F4,Kennesaw State,Michigan,3,3,0
+F4,Clemson,St. John's,3,0,3
+F4,Villanova,Virginia,3,3,0
+F4,Miami FL,Miami OH,3,1,2
+F4,Kennesaw State,Virginia,3,1,2
+F4,Clemson,South Florida,3,0,3
+F4,Clemson,UCF,3,3,0
+F4,North Carolina,South Florida,2,0,2
+F4,Arizona,Texas Tech,2,2,0
+F4,Saint Louis,Wisconsin,2,0,2
+F4,Arizona,Virginia,2,2,0
+F4,Duke,Idaho,2,1,1
+F4,Cal Baptist,Houston,2,1,1
+F4,Virginia,Wisconsin,2,1,1
+F4,Howard,Texas,2,0,2
+F4,High Point,Virginia,2,1,1
+F4,Clemson,Michigan State,2,1,1
+F4,North Carolina,Siena,2,0,2
+F4,Prairie View A&M,TCU,2,1,1
+F4,Furman,Texas A&M,2,1,1
+F4,Saint Mary's,TCU,2,0,2
+F4,Florida,Louisville,2,1,1
+F4,Duke,Iowa,2,2,0
+F4,Saint Mary's,Siena,2,2,0
+F4,Florida,UCLA,2,0,2
+F4,Georgia,Missouri,2,0,2
+F4,Iowa,Siena,2,2,0
+F4,TCU,Vanderbilt,2,1,1
+F4,Miami FL,Michigan,2,2,0
+F4,Akron,Villanova,2,0,2
+F4,Santa Clara,Texas,2,1,1
+F4,Hofstra,Villanova,2,0,2
+F4,Northern Iowa,Prairie View A&M,2,1,1
+F4,Saint Mary's,UCLA,2,1,1
+F4,Idaho,South Florida,2,1,1
+F4,TCU,Texas A&M,2,2,0
+F4,Texas A&M,UCLA,2,0,2
+F4,Arizona,Miami OH,2,0,2
+F4,Furman,Nebraska,2,1,1
+F4,Siena,Vanderbilt,2,1,1
+F4,Saint Mary's,UCF,2,1,1
+F4,Kansas,Penn,2,2,0
+F4,North Dakota State,Penn,2,0,2
+F4,North Carolina,St. John's,2,1,1
+F4,Texas Tech,Utah State,2,0,2
+F4,North Carolina,Ohio State,2,0,2
+F4,High Point,Howard,2,1,1
+F4,Houston,Siena,2,0,2
+F4,Kentucky,Villanova,2,0,2
+F4,Siena,Texas A&M,2,2,0
+F4,South Florida,Texas A&M,2,1,1
+F4,Akron,Gonzaga,1,0,1
+F4,BYU,Santa Clara,1,0,1
+F4,Michigan State,Saint Mary's,1,1,0
+F4,Kentucky,Texas,1,0,1
+F4,Howard,Utah State,1,1,0
+F4,Akron,Texas,1,1,0
+F4,Illinois,Ohio State,1,0,1
+F4,Santa Clara,Utah State,1,0,1
+F4,Hawaii,Saint Louis,1,1,0
+F4,Furman,Vanderbilt,1,0,1
+F4,Florida,Michigan State,1,0,1
+F4,Arkansas,Saint Louis,1,1,0
+F4,BYU,Kentucky,1,1,0
+F4,Houston,St. John's,1,1,0
+F4,South Florida,Troy,1,1,0
+F4,St. John's,Troy,1,1,0
+F4,Furman,Iowa,1,0,1
+F4,Iowa State,Villanova,1,0,1
+F4,North Carolina,UCF,1,0,1
+F4,Arizona,Tennessee,1,1,0
+F4,Kennesaw State,Texas Tech,1,1,0
+F4,North Dakota State,Prairie View A&M,1,0,1
+F4,Saint Louis,Villanova,1,0,1
+F4,North Carolina,UCLA,1,1,0
+F4,Georgia,Miami FL,1,0,1
+F4,BYU,Tennessee,1,0,1
+F4,Michigan State,North Carolina,1,1,0
+F4,McNeese State,UCF,1,1,0
+F4,Kentucky,Miami FL,1,0,1
+F4,Iowa,St. John's,1,0,1
+F4,Ohio State,Troy,1,0,1
+F4,Georgia,Texas,1,0,1
+F4,Troy,UCLA,1,0,1
+F4,Michigan State,Nebraska,1,0,1
+F4,Florida,Furman,1,0,1
+F4,Illinois,Louisville,1,0,1
+F4,St. John's,Vanderbilt,1,0,1
+F4,Alabama,Texas,1,0,1
+F4,Kennesaw State,Miami OH,1,1,0
+F4,Louisville,Texas A&M,1,1,0
+F4,Hawaii,Hofstra,1,0,1
+F4,Akron,Missouri,1,0,1
+F4,Louisville,Troy,1,1,0
+F4,Connecticut,VCU,1,0,1
+F4,South Florida,VCU,1,1,0
+F4,Villanova,Wright State,1,1,0
+F4,Iowa,Ohio State,1,0,1
+F4,Northern Iowa,VCU,1,1,0
+F4,High Point,Hofstra,1,1,0
+F4,Kentucky,Wisconsin,1,0,1
+F4,Iowa,North Dakota State,1,0,1
+F4,North Carolina,TCU,1,0,1
+F4,Florida,UCF,1,1,0
+F4,Gonzaga,Michigan,1,1,0
+F4,Texas,Virginia,1,1,0
+F4,Alabama,Miami FL,1,0,1
+F4,Kentucky,Utah State,1,0,1
+F4,Georgia,Hawaii,1,0,1
+F4,Akron,High Point,1,0,1
+F4,High Point,Wright State,1,1,0
+F4,BYU,Virginia,1,1,0
+F4,Duke,Illinois,1,1,0
+F4,Kennesaw State,Wright State,1,1,0
+F4,High Point,Saint Louis,1,0,1
+F4,Alabama,Missouri,1,0,1
+F4,Gonzaga,Texas Tech,1,0,1
+F4,Akron,Wisconsin,1,0,1
+F4,Alabama,BYU,1,0,1
+F4,Furman,McNeese State,1,0,1
+F4,Prairie View A&M,UCF,1,0,1
+F4,Ohio State,Texas A&M,1,1,0
+F4,Queens,Tennessee State,1,1,0
+F4,Hawaii,Miami OH,1,1,0
+F4,Alabama,Wisconsin,1,0,1
+F4,Miami FL,Tennessee State,1,0,1
+F4,Iowa State,Kennesaw State,1,0,1
+F4,Gonzaga,Kentucky,1,1,0
+F4,Connecticut,Saint Mary's,1,0,1
+F4,Howard,Wisconsin,1,0,1
+F4,Tennessee State,Texas,1,0,1
+F4,Furman,Troy,1,1,0
+F4,Furman,Saint Mary's,1,0,1
+F4,Utah State,Virginia,1,1,0
+F4,Saint Louis,Utah State,1,0,1
+F4,Miami FL,Tennessee,1,0,1
+F4,Clemson,UCLA,1,0,1
+F4,Wisconsin,Wright State,1,1,0
+F4,Duke,Troy,1,1,0
+F4,Florida,Kansas,1,0,1
+F4,Cal Baptist,Illinois,1,1,0
+F4,Miami FL,Santa Clara,1,1,0
+F4,Miami FL,Virginia,1,1,0
+F4,Northern Iowa,Texas A&M,1,1,0
+F4,Duke,Houston,1,0,1
+F4,Furman,North Carolina,1,1,0
+F4,BYU,Wright State,1,1,0
+F4,Siena,VCU,1,0,1
+F4,Arkansas,Howard,1,0,1
+F4,UCLA,Vanderbilt,1,0,1
+F4,Arkansas,Virginia,1,0,1
+F4,Northern Iowa,Vanderbilt,1,0,1
+F4,Texas A&M,UCF,1,1,0
+F4,Iowa State,Texas,1,0,1
+F4,Georgia,Gonzaga,1,0,1
+F4,Alabama,Utah State,1,0,1
+F4,Illinois,TCU,1,1,0
+F4,Iowa,Michigan State,1,1,0
+F4,Missouri,Tennessee,1,0,1
+F4,Akron,BYU,1,1,0
+F4,Purdue,Tennessee,1,1,0
+F4,Kennesaw State,Tennessee,1,1,0
+F4,UCLA,VCU,1,0,1
+F4,Idaho,Ohio State,1,0,1
+F4,South Florida,Vanderbilt,1,1,0
+F4,Idaho,TCU,1,1,0
+F4,Tennessee,Villanova,1,0,1
+F4,Iowa,UCF,1,0,1
+F4,Iowa,Louisville,1,0,1
+F4,Michigan,Texas,1,0,1
+F4,Arkansas,Miami OH,1,0,1
+F4,Florida,Northern Iowa,1,0,1
+F4,Florida,North Dakota State,1,0,1
+F4,Kansas,Prairie View A&M,1,1,0
+Championship,LIU Brooklyn,Penn,63,34,29
+Championship,Penn,Queens,61,27,34
+Championship,Cal Baptist,LIU Brooklyn,59,27,32
+Championship,Cal Baptist,Queens,54,21,33
+Championship,LIU Brooklyn,McNeese State,33,17,16
+Championship,Duke,LIU Brooklyn,21,0,21
+Championship,LIU Brooklyn,Louisville,19,17,2
+Championship,McNeese State,Queens,19,7,12
+Championship,Cal Baptist,Miami OH,19,9,10
+Championship,Duke,Queens,18,1,17
+Championship,LIU Brooklyn,Siena,17,9,8
+Championship,Miami OH,Penn,15,5,10
+Championship,LIU Brooklyn,Ohio State,13,8,5
+Championship,Queens,South Florida,13,7,6
+Championship,LIU Brooklyn,Prairie View A&M,13,6,7
+Championship,Prairie View A&M,Queens,10,5,5
+Championship,McNeese State,Miami OH,10,4,6
+Championship,Penn,Villanova,10,6,4
+Championship,Ohio State,Queens,9,3,6
+Championship,Penn,Wisconsin,7,5,2
+Championship,Cal Baptist,Villanova,7,7,0
+Championship,Queens,Siena,7,1,6
+Championship,Louisville,Queens,7,1,6
+Championship,LIU Brooklyn,Saint Mary's,6,6,0
+Championship,McNeese State,Michigan,6,4,2
+Championship,BYU,Penn,6,0,6
+Championship,Cal Baptist,High Point,6,4,2
+Championship,Georgia,Siena,6,1,5
+Championship,Duke,Miami OH,6,0,6
+Championship,Penn,Texas,6,2,4
+Championship,Miami OH,Prairie View A&M,6,4,2
+Championship,High Point,Penn,6,2,4
+Championship,LIU Brooklyn,South Florida,6,1,5
+Championship,Queens,TCU,6,3,3
+Championship,Howard,Penn,6,5,1
+Championship,Cal Baptist,Howard,5,1,4
+Championship,Miami OH,Ohio State,5,3,2
+Championship,LIU Brooklyn,Northern Iowa,5,3,2
+Championship,LIU Brooklyn,TCU,5,5,0
+Championship,Cal Baptist,Wisconsin,5,3,2
+Championship,LIU Brooklyn,St. John's,5,3,2
+Championship,Queens,VCU,5,3,2
+Championship,Michigan,Penn,5,1,4
+Championship,Clemson,LIU Brooklyn,5,0,5
+Championship,Florida,Queens,4,0,4
+Championship,Louisville,Miami OH,4,2,2
+Championship,Hawaii,Penn,4,0,4
+Championship,Penn,Santa Clara,4,3,1
+Championship,McNeese State,Villanova,4,4,0
+Championship,Idaho,Villanova,4,3,1
+Championship,Florida,LIU Brooklyn,4,0,4
+Championship,Michigan,Siena,4,2,2
+Championship,Cal Baptist,Texas Tech,4,3,1
+Championship,Penn,Tennessee,4,2,2
+Championship,BYU,Cal Baptist,4,0,4
+Championship,LIU Brooklyn,UCLA,4,3,1
+Championship,Cal Baptist,Utah State,4,2,2
+Championship,Akron,Penn,4,1,3
+Championship,Queens,UCLA,4,4,0
+Championship,Florida,Miami OH,4,2,2
+Championship,Penn,Wright State,4,2,2
+Championship,Georgia,McNeese State,3,2,1
+Championship,Cal Baptist,Georgia,3,1,2
+Championship,Furman,Miami OH,3,2,1
+Championship,Northern Iowa,Queens,3,2,1
+Championship,Siena,Villanova,3,1,2
+Championship,Penn,Utah State,3,2,1
+Championship,Queens,Vanderbilt,3,2,1
+Championship,Duke,Howard,3,3,0
+Championship,McNeese State,Wisconsin,3,2,1
+Championship,Iowa,LIU Brooklyn,3,1,2
+Championship,Clemson,Queens,3,2,1
+Championship,McNeese State,Texas Tech,3,2,1
+Championship,LIU Brooklyn,Vanderbilt,3,3,0
+Championship,BYU,Ohio State,3,1,2
+Championship,Cal Baptist,Michigan,3,3,0
+Championship,Queens,St. John's,3,3,0
+Championship,Duke,Hawaii,3,3,0
+Championship,Cal Baptist,Texas,3,3,0
+Championship,LIU Brooklyn,UCF,3,3,0
+Championship,High Point,Siena,3,2,1
+Championship,Kansas,LIU Brooklyn,3,1,2
+Championship,LIU Brooklyn,North Dakota State,3,1,2
+Championship,Gonzaga,McNeese State,2,0,2
+Championship,McNeese State,Santa Clara,2,0,2
+Championship,Michigan State,Queens,2,0,2
+Championship,Miami OH,South Florida,2,1,1
+Championship,Howard,McNeese State,2,1,1
+Championship,Arizona,Cal Baptist,2,0,2
+Championship,Miami OH,Michigan State,2,2,0
+Championship,Miami OH,VCU,2,0,2
+Championship,Houston,Queens,2,0,2
+Championship,Louisville,Texas,2,2,0
+Championship,Arizona,Penn,2,0,2
+Championship,Howard,Louisville,2,0,2
+Championship,High Point,Prairie View A&M,2,0,2
+Championship,Cal Baptist,Tennessee,2,2,0
+Championship,Cal Baptist,Wright State,2,0,2
+Championship,Queens,UCF,2,2,0
+Championship,LIU Brooklyn,North Carolina,2,2,0
+Championship,Howard,St. John's,2,0,2
+Championship,Furman,LIU Brooklyn,2,0,2
+Championship,BYU,Louisville,2,1,1
+Championship,High Point,McNeese State,2,0,2
+Championship,Duke,High Point,2,1,1
+Championship,Miami FL,South Florida,2,1,1
+Championship,LIU Brooklyn,Michigan State,2,2,0
+Championship,Miami FL,Siena,2,0,2
+Championship,LIU Brooklyn,VCU,2,2,0
+Championship,North Carolina,Queens,2,1,1
+Championship,Cal Baptist,Missouri,2,1,1
+Championship,Kansas,Queens,2,1,1
+Championship,Nebraska,Queens,2,0,2
+Championship,Arkansas,Penn,2,1,1
+Championship,Kennesaw State,Penn,2,1,1
+Championship,Idaho,LIU Brooklyn,2,1,1
+Championship,Ohio State,Villanova,2,2,0
+Championship,North Dakota State,Queens,2,1,1
+Championship,Howard,Saint Mary's,2,0,2
+Championship,Prairie View A&M,Utah State,2,0,2
+Championship,Queens,Texas A&M,2,2,0
+Championship,Kennesaw State,Siena,2,1,1
+Championship,Georgia,Louisville,2,0,2
+Championship,McNeese State,Utah State,2,2,0
+Championship,Florida,Wisconsin,2,2,0
+Championship,Louisville,Saint Louis,2,2,0
+Championship,Kentucky,Penn,2,2,0
+Championship,Penn,Virginia,2,2,0
+Championship,Siena,Virginia,2,1,1
+Championship,Georgia,Penn,2,0,2
+Championship,McNeese State,Texas,2,0,2
+Championship,Howard,South Florida,2,1,1
+Championship,Cal Baptist,Saint Louis,1,1,0
+Championship,Siena,Texas,1,1,0
+Championship,Miami OH,Siena,1,0,1
+Championship,Arizona,Ohio State,1,0,1
+Championship,Akron,Clemson,1,0,1
+Championship,Akron,Ohio State,1,0,1
+Championship,Cal Baptist,Hawaii,1,1,0
+Championship,South Florida,Texas Tech,1,1,0
+Championship,Akron,Saint Mary's,1,0,1
+Championship,Arkansas,Louisville,1,0,1
+Championship,BYU,St. John's,1,0,1
+Championship,Prairie View A&M,Wisconsin,1,1,0
+Championship,Howard,Vanderbilt,1,0,1
+Championship,North Carolina,Villanova,1,0,1
+Championship,Akron,St. John's,1,0,1
+Championship,High Point,South Florida,1,0,1
+Championship,St. John's,Virginia,1,1,0
+Championship,Iowa,Texas,1,1,0
+Championship,Miami OH,Troy,1,1,0
+Championship,Alabama,Michigan State,1,1,0
+Championship,Miami OH,North Dakota State,1,0,1
+Championship,Duke,Michigan,1,1,0
+Championship,Howard,Iowa,1,0,1
+Championship,Texas Tech,Vanderbilt,1,0,1
+Championship,Arizona,TCU,1,0,1
+Championship,Missouri,Prairie View A&M,1,0,1
+Championship,Furman,Kennesaw State,1,1,0
+Championship,Prairie View A&M,Villanova,1,1,0
+Championship,Gonzaga,Siena,1,1,0
+Championship,North Carolina,Tennessee,1,1,0
+Championship,Iowa,Queens,1,0,1
+Championship,Miami OH,Saint Mary's,1,0,1
+Championship,Hawaii,McNeese State,1,1,0
+Championship,Miami OH,North Carolina,1,0,1
+Championship,BYU,North Dakota State,1,0,1
+Championship,Duke,Wisconsin,1,0,1
+Championship,Troy,Wright State,1,1,0
+Championship,Iowa,Tennessee,1,1,0
+Championship,Furman,Howard,1,1,0
+Championship,Miami OH,Vanderbilt,1,1,0
+Championship,Duke,Texas,1,1,0
+Championship,VCU,Villanova,1,0,1
+Championship,Clemson,High Point,1,1,0
+Championship,Queens,Troy,1,1,0
+Championship,Missouri,Nebraska,1,1,0
+Championship,North Carolina,Texas Tech,1,1,0
+Championship,Cal Baptist,Hofstra,1,1,0
+Championship,St. John's,Wright State,1,1,0
+Championship,North Dakota State,Wisconsin,1,0,1
+Championship,Louisville,Missouri,1,0,1
+Championship,Miami FL,VCU,1,1,0
+Championship,BYU,Troy,1,1,0
+Championship,LIU Brooklyn,Nebraska,1,0,1
+Championship,McNeese State,Tennessee,1,0,1
+Championship,High Point,Louisville,1,1,0
+Championship,Georgia,UCLA,1,0,1
+Championship,Prairie View A&M,Texas,1,1,0
+Championship,Michigan,Prairie View A&M,1,0,1
+Championship,Akron,McNeese State,1,0,1
+Championship,Duke,Villanova,1,1,0
+Championship,Howard,Prairie View A&M,1,0,1
+Championship,Howard,Troy,1,0,1
+Championship,Alabama,Ohio State,1,0,1
+Championship,Miami FL,St. John's,1,0,1
+Championship,BYU,South Florida,1,0,1
+Championship,BYU,UCLA,1,0,1
+Championship,Saint Louis,Texas A&M,1,0,1
+Championship,Missouri,UCLA,1,0,1
+Championship,Louisville,Virginia,1,1,0
+Championship,Howard,TCU,1,0,1
+Championship,Kansas,Miami OH,1,0,1
+Championship,Michigan State,Santa Clara,1,1,0
+Championship,Florida,Villanova,1,1,0
+Championship,Miami OH,Northern Iowa,1,0,1
+Championship,Missouri,Ohio State,1,0,1
+Championship,Hofstra,Texas A&M,1,1,0
+Championship,Penn,Tennessee State,1,1,0
+Championship,Louisville,Tennessee State,1,0,1
+Championship,St. John's,Texas Tech,1,1,0
+Championship,Michigan,Troy,1,0,1
+Championship,Ohio State,Saint Louis,1,1,0
+Championship,Arizona,McNeese State,1,0,1
+Championship,High Point,North Carolina,1,0,1
+Championship,Michigan State,Saint Louis,1,1,0
+Championship,Kennesaw State,Nebraska,1,0,1
+Championship,Duke,Gonzaga,1,1,0
+Championship,Duke,Georgia,1,1,0
+Championship,South Florida,Virginia,1,1,0
+Championship,Siena,Wisconsin,1,0,1
+Championship,Kennesaw State,South Florida,1,0,1
+Championship,Furman,Queens,1,1,0
+Championship,McNeese State,Missouri,1,1,0
+Championship,Georgia,North Dakota State,1,1,0
+Championship,Georgia,Ohio State,1,0,1
+Championship,BYU,Duke,1,1,0
+Championship,BYU,Saint Mary's,1,0,1
+Championship,Saint Mary's,Texas,1,0,1
+Championship,Idaho,Saint Louis,1,0,1
+Championship,BYU,Prairie View A&M,1,0,1
+Championship,Iowa State,McNeese State,1,0,1
+Championship,Howard,Nebraska,1,0,1
+Championship,Siena,Utah State,1,1,0
+Championship,High Point,Ohio State,1,1,0
+Championship,Ohio State,Tennessee,1,0,1
+Championship,Akron,UCLA,1,0,1
+Championship,Michigan,North Carolina,1,0,1
+Championship,Cal Baptist,Iowa State,1,1,0
+Championship,Kennesaw State,TCU,1,0,1
+Championship,Ohio State,Tennessee State,1,1,0
+Championship,UCLA,Wright State,1,0,1
+Championship,South Florida,Wisconsin,1,1,0
+Championship,Clemson,Howard,1,1,0
+Championship,Miami FL,Penn,1,0,1
+Championship,Missouri,Penn,1,1,0
+Championship,TCU,Wisconsin,1,1,0
+Championship,Iowa,Utah State,1,1,0
+Championship,Furman,High Point,1,1,0
+Championship,BYU,McNeese State,1,1,0
+Championship,Clemson,Villanova,1,1,0
+Championship,Houston,Miami OH,1,0,1
+Championship,Howard,VCU,1,1,0
+Championship,Ohio State,Texas,1,1,0
+Championship,Texas,Vanderbilt,1,0,1
+Championship,Texas,Texas A&M,1,1,0
+Championship,Clemson,Gonzaga,1,1,0
+Championship,Louisville,Miami FL,1,0,1
+Championship,BYU,Vanderbilt,1,0,1
+Championship,Illinois,Miami OH,1,0,1
+Championship,Georgia,Prairie View A&M,1,1,0
+Championship,Miami OH,St. John's,1,0,1
+Championship,Siena,Tennessee,1,1,0
+Championship,Cal Baptist,Purdue,1,1,0
+Championship,Vanderbilt,Wright State,1,0,1
+Championship,Saint Louis,Troy,1,0,1
+Championship,Iowa State,Penn,1,0,1
+Championship,Georgia,South Florida,1,0,1
+Championship,Louisville,Wright State,1,1,0
+Championship,Clemson,Miami OH,1,0,1
+Championship,Akron,Siena,1,0,1
+Championship,Louisville,Wisconsin,1,1,0
+Championship,LIU Brooklyn,Texas A&M,1,1,0
+Championship,Missouri,Siena,1,0,1
+Championship,Northern Iowa,Saint Louis,1,1,0
+Championship,Ohio State,Texas Tech,1,1,0
+Championship,Cal Baptist,Kennesaw State,1,0,1
+Championship,Howard,Texas A&M,1,1,0
+Championship,Arkansas,UCLA,1,1,0

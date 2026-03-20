@@ -248,7 +248,7 @@ print("="*80)
 tournament_sim = ImprovedTournamentSimulator(df, prediction_func)  # Use original df with proper column names
 monte_carlo = MonteCarloSimulator(tournament_sim)
 
-results_df = monte_carlo.run_simulations(n_simulations=1000, year=2026)
+results_df = monte_carlo.run_simulations(n_simulations=10_000, year=2026)
 most_likely_bracket = monte_carlo.get_most_likely_bracket(results_df)
 
 # =============================================================================
